@@ -485,25 +485,6 @@ if ($conn) {
                 </button>
             </form>
 
-            <!-- Quick Demo Accounts Helper -->
-            <div class="mt-5 pt-4 border-t border-gray-100">
-                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Quick Demo Fill</p>
-                <div class="grid grid-cols-3 gap-2 text-xs">
-                    <button type="button" onclick="fillDemo('juan@example.com', 'demo123')"
-                        class="px-2.5 py-2 rounded-lg bg-gray-50 hover:bg-blue-50 text-gray-700 hover:text-primary border border-secondary font-medium transition">
-                        Applicant
-                    </button>
-                    <button type="button" onclick="fillDemo('hr@techflow.ph', 'demo123')"
-                        class="px-2.5 py-2 rounded-lg bg-gray-50 hover:bg-blue-50 text-gray-700 hover:text-primary border border-secondary font-medium transition">
-                        Employer
-                    </button>
-                    <button type="button" onclick="fillDemo('admin@reco.com', 'admin123')"
-                        class="px-2.5 py-2 rounded-lg bg-gray-50 hover:bg-blue-50 text-gray-700 hover:text-primary border border-secondary font-medium transition">
-                        Admin
-                    </button>
-                </div>
-            </div>
-
             <div class="mt-5 text-center">
                 <p class="text-gray-500 text-sm">Don't have an account?
                     <button type="button" onclick="openModal('register')" class="text-primary hover:text-blue-600 font-semibold">
@@ -675,11 +656,6 @@ if ($conn) {
                 companyField.classList.add('hidden');
                 if (input) input.required = false;
             }
-        }
-
-        function fillDemo(email, password) {
-            document.getElementById('login-email').value = email;
-            document.getElementById('login-password').value = password;
         }
 
         document.addEventListener('keydown', function (e) {
